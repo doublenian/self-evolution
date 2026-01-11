@@ -1,0 +1,24 @@
+{
+  "name": "self-evolving-skills",
+  "version": "1.0.0",
+  "description": "A framework for creating self-evolving skills that improve through performance monitoring and data-driven optimization",
+  "main": "lib/evolution-engine.js",
+  "scripts": {
+    "evolve": "node lib/evolution-engine.js",
+    "analyze": "node lib/evolution-engine.js analyze",
+    "generate": "node lib/evolution-engine.js generate"
+  },
+  "keywords": [
+    "self-evolution",
+    "machine-learning",
+    "ai",
+    "skills",
+    "automation",
+    "optimization"
+  ],
+  "author": "AI Evolution System",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

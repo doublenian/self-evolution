@@ -1,0 +1,209 @@
+{
+  "name": "smart-commit",
+  "version": "1.0.0",
+  "parent_version": null,
+  "created_at": "2025-01-11T10:00:00Z",
+  "last_evolved_at": "2026-01-11T08:41:46.807Z",
+  "metrics": {
+    "success_rate": 0.6666666666666666,
+    "avg_execution_time": 1133.3333333333333,
+    "user_feedback": 0.6666666666666666,
+    "total_executions": 15,
+    "error_rate": 0,
+    "acceptance_count": 10,
+    "rejection_count": 5,
+    "edit_count": 0
+  },
+  "patterns": {
+    "common_types": [],
+    "common_scopes": [],
+    "avg_description_length": 0,
+    "project_specific_rules": []
+  },
+  "evolution_history": [
+    {
+      "version": "1.0.2",
+      "from_version": "1.0.0",
+      "change_type": "failure_fix",
+      "changes": "Address failures: Missing scope, Too vague, Wrong type, Too long",
+      "improvement": 0.18,
+      "timestamp": "2026-01-11T08:41:46.807Z",
+      "test_metrics": {
+        "success_rate": 0.85,
+        "avg_execution_time": 1100,
+        "user_feedback": 4.5
+      }
+    },
+    {
+      "version": "1.0.2-rollback",
+      "from_version": "1.0.2",
+      "to_version": "1.0.0",
+      "change_type": "rollback",
+      "timestamp": "2026-01-11T08:41:46.809Z",
+      "reason": "Performance degradation or user request"
+    }
+  ],
+  "evolution_config": {
+    "min_samples_before_evolution": 20,
+    "min_improvement_threshold": 0.1,
+    "feedback_learning_rate": 0.5,
+    "auto_evolve_enabled": true
+  },
+  "learning_data": {
+    "successful_examples": [
+      {
+        "timestamp": "2026-01-11T08:41:46.789Z",
+        "input": {
+          "commit_type": "feat(api)"
+        },
+        "output": {
+          "message": "Generated commit for: feat(api)"
+        },
+        "feedback": "Perfect!"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.796Z",
+        "input": {
+          "commit_type": "fix(ui)"
+        },
+        "output": {
+          "message": "Generated commit for: fix(ui)"
+        },
+        "feedback": "Good"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.796Z",
+        "input": {
+          "commit_type": "docs(readme)"
+        },
+        "output": {
+          "message": "Generated commit for: docs(readme)"
+        },
+        "feedback": "Great"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.797Z",
+        "input": {
+          "commit_type": "test(auth)"
+        },
+        "output": {
+          "message": "Generated commit for: test(auth)"
+        },
+        "feedback": "Good"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.797Z",
+        "input": {
+          "commit_type": "refactor(db)"
+        },
+        "output": {
+          "message": "Generated commit for: refactor(db)"
+        },
+        "feedback": "Excellent"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.798Z",
+        "input": {
+          "commit_type": "style(css)"
+        },
+        "output": {
+          "message": "Generated commit for: style(css)"
+        },
+        "feedback": "Perfect"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.798Z",
+        "input": {
+          "commit_type": "chore(deps)"
+        },
+        "output": {
+          "message": "Generated commit for: chore(deps)"
+        },
+        "feedback": "Good"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.799Z",
+        "input": {
+          "commit_type": "feat(api)"
+        },
+        "output": {
+          "message": "Generated commit for: feat(api)"
+        },
+        "feedback": "Great"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.803Z",
+        "input": {
+          "commit_type": "docs(api)"
+        },
+        "output": {
+          "message": "Generated commit for: docs(api)"
+        },
+        "feedback": "Good"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.805Z",
+        "input": {
+          "commit_type": "test(commit)"
+        },
+        "output": {
+          "message": "Generated commit for: test(commit)"
+        },
+        "feedback": "Perfect"
+      }
+    ],
+    "failed_examples": [
+      {
+        "timestamp": "2026-01-11T08:41:46.796Z",
+        "input": {
+          "commit_type": "feat"
+        },
+        "output": {
+          "message": "Generated commit for: feat"
+        },
+        "reason": "Missing scope"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.796Z",
+        "input": {
+          "commit_type": "fix stuff"
+        },
+        "output": {
+          "message": "Generated commit for: fix stuff"
+        },
+        "reason": "Too vague"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.797Z",
+        "input": {
+          "commit_type": "update feature"
+        },
+        "output": {
+          "message": "Generated commit for: update feature"
+        },
+        "reason": "Wrong type"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.798Z",
+        "input": {
+          "commit_type": "fix bug"
+        },
+        "output": {
+          "message": "Generated commit for: fix bug"
+        },
+        "reason": "Missing scope"
+      },
+      {
+        "timestamp": "2026-01-11T08:41:46.805Z",
+        "input": {
+          "commit_type": "feat(api): add comprehensive user authentication system with OAuth2 and JWT tokens"
+        },
+        "output": {
+          "message": "Generated commit for: feat(api): add comprehensive user authentication system with OAuth2 and JWT tokens"
+        },
+        "reason": "Too long"
+      }
+    ],
+    "user_edits": []
+  }
+}
